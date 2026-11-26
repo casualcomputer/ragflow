@@ -1,0 +1,19 @@
+RAGFlow Streamlit
+
+The login public key (src/ragflow_core/login_public.pem), connector configuration
+presets (src/ragflow_core/connector_presets.json), deployment initialization SQL,
+Kvrocks entrypoint, service configuration template, and adapted Compose configuration
+(deploy/) originate from RAGFlow:
+https://github.com/infiniflow/ragflow
+Revision bb7b3c28888c21e1610678d3d7b8c2094265a644
+Copyright 2026 The InfiniFlow Authors. All Rights Reserved.
+Licensed under the Apache License, Version 2.0; see LICENSE.upstream.
+
+deploy/entrypoint-sagemaker.sh adapts /ragflow/entrypoint.sh from the official
+infiniflow/ragflow:v1.0.0 image (digest
+sha256:ed8dff41a7530ed8fb037fe7479a7c535429d42fa8d00aec28b54bcbc056934d),
+with bundled nginx startup removed for the Streamlit deployment.
+
+HTTP action paths and field contracts were inspected from that revision's Go
+routers, handlers, services, and frontend configuration. No backend code or private
+keys are bundled with this project.

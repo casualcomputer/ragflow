@@ -1,0 +1,544 @@
+{
+  "rss": {
+    "name": "",
+    "source": "rss",
+    "config": {
+      "feed_url": "",
+      "batch_size": 2
+    }
+  },
+  "sitemap": {
+    "name": "",
+    "source": "sitemap",
+    "config": {
+      "sitemap_url": "",
+      "url_filter": "",
+      "follow_pdf_links": false,
+      "restrict_pdf_to_domain": true,
+      "user_agent": "",
+      "batch_size": 10
+    }
+  },
+  "s3": {
+    "name": "",
+    "source": "s3",
+    "config": {
+      "bucket_name": "",
+      "bucket_type": "s3",
+      "prefix": "",
+      "credentials": {
+        "aws_access_key_id": "",
+        "aws_secret_access_key": "",
+        "region": "",
+        "authentication_method": "access_key",
+        "aws_role_arn": "",
+        "endpoint_url": "",
+        "addressing_style": "virtual"
+      }
+    }
+  },
+  "r2": {
+    "name": "",
+    "source": "r2",
+    "config": {
+      "bucket_name": "",
+      "credentials": {
+        "account_id": "",
+        "r2_access_key_id": "",
+        "r2_secret_access_key": ""
+      }
+    }
+  },
+  "notion": {
+    "name": "",
+    "source": "notion",
+    "config": {
+      "root_page_id": "",
+      "credentials": {
+        "notion_integration_token": ""
+      }
+    }
+  },
+  "discord": {
+    "name": "",
+    "source": "discord",
+    "config": {
+      "server_ids": [],
+      "channels": [],
+      "credentials": {
+        "discord_bot_token": ""
+      }
+    }
+  },
+  "xquik": {
+    "name": "",
+    "source": "xquik",
+    "config": {
+      "query": "",
+      "query_type": "Latest",
+      "page_size": 100,
+      "max_pages": 10,
+      "batch_size": 32,
+      "request_delay": 0.5,
+      "credentials": {
+        "xquik_api_key": ""
+      }
+    }
+  },
+  "confluence": {
+    "name": "",
+    "source": "confluence",
+    "config": {
+      "wiki_base": "",
+      "is_cloud": true,
+      "space": "",
+      "page_id": "",
+      "credentials": {
+        "confluence_username": "",
+        "confluence_access_token": ""
+      },
+      "index_mode": "everything"
+    }
+  },
+  "google_drive": {
+    "name": "",
+    "source": "google_drive",
+    "config": {
+      "include_shared_drives": false,
+      "include_my_drives": true,
+      "include_files_shared_with_me": false,
+      "allow_images": false,
+      "shared_drive_urls": "",
+      "shared_folder_urls": "",
+      "my_drive_emails": "",
+      "specific_user_emails": "",
+      "credentials": {
+        "google_primary_admin": "",
+        "google_tokens": "",
+        "authentication_method": "uploaded"
+      }
+    }
+  },
+  "gmail": {
+    "name": "",
+    "source": "gmail",
+    "config": {
+      "credentials": {
+        "google_primary_admin": "",
+        "google_tokens": "",
+        "authentication_method": "uploaded"
+      }
+    }
+  },
+  "google_cloud_storage": {
+    "name": "",
+    "source": "google_cloud_storage",
+    "config": {
+      "bucket_name": "",
+      "credentials": {
+        "access_key_id": "",
+        "secret_access_key": ""
+      }
+    }
+  },
+  "oci_storage": {
+    "name": "",
+    "source": "oci_storage",
+    "config": {
+      "bucket_name": "",
+      "credentials": {
+        "namespace": "",
+        "region": "",
+        "access_key_id": "",
+        "secret_access_key": ""
+      }
+    }
+  },
+  "moodle": {
+    "name": "",
+    "source": "moodle",
+    "config": {
+      "moodle_url": "",
+      "credentials": {
+        "moodle_token": ""
+      }
+    }
+  },
+  "teams": {
+    "name": "",
+    "source": "teams",
+    "config": {
+      "credentials": {
+        "tenant_id": "",
+        "client_id": "",
+        "client_secret": ""
+      }
+    }
+  },
+  "slack": {
+    "name": "",
+    "source": "slack",
+    "config": {
+      "channels": [],
+      "credentials": {
+        "slack_bot_token": ""
+      }
+    }
+  },
+  "sharepoint": {
+    "name": "",
+    "source": "sharepoint",
+    "config": {
+      "credentials": {
+        "site_url": "",
+        "tenant_id": "",
+        "client_id": "",
+        "client_secret": ""
+      }
+    }
+  },
+  "jira": {
+    "name": "",
+    "source": "jira",
+    "config": {
+      "is_cloud": true,
+      "base_url": "",
+      "project_key": "",
+      "jql_query": "",
+      "batch_size": 2,
+      "include_comments": true,
+      "include_attachments": false,
+      "attachment_size_limit": 10485760,
+      "labels_to_skip": [],
+      "comment_email_blacklist": [],
+      "scoped_token": false,
+      "credentials": {
+        "jira_user_email": "",
+        "jira_username": "",
+        "jira_api_token": "",
+        "jira_password": ""
+      }
+    }
+  },
+  "webdav": {
+    "name": "",
+    "source": "webdav",
+    "config": {
+      "base_url": "",
+      "remote_path": "/",
+      "credentials": {
+        "username": "",
+        "password": ""
+      }
+    }
+  },
+  "dropbox": {
+    "name": "",
+    "source": "dropbox",
+    "config": {
+      "batch_size": 2,
+      "credentials": {
+        "dropbox_access_token": ""
+      }
+    }
+  },
+  "box": {
+    "name": "",
+    "source": "box",
+    "config": {
+      "name": "",
+      "folder_id": "0",
+      "credentials": {
+        "box_tokens": ""
+      }
+    }
+  },
+  "airtable": {
+    "name": "",
+    "source": "airtable",
+    "config": {
+      "name": "",
+      "base_id": "",
+      "table_name_or_id": "",
+      "credentials": {
+        "airtable_access_token": ""
+      }
+    }
+  },
+  "gitlab": {
+    "name": "",
+    "source": "gitlab",
+    "config": {
+      "project_owner": "",
+      "project_name": "",
+      "gitlab_url": "https://gitlab.com",
+      "include_mrs": true,
+      "include_issues": true,
+      "include_code_files": true,
+      "credentials": {
+        "gitlab_access_token": ""
+      }
+    }
+  },
+  "asana": {
+    "name": "",
+    "source": "asana",
+    "config": {
+      "name": "",
+      "asana_workspace_id": "",
+      "asana_project_ids": "",
+      "asana_team_id": "",
+      "credentials": {
+        "asana_api_token_secret": ""
+      }
+    }
+  },
+  "github": {
+    "name": "",
+    "source": "github",
+    "config": {
+      "repository_owner": "",
+      "repository_name": "",
+      "include_pull_requests": true,
+      "include_issues": true,
+      "credentials": {
+        "github_access_token": ""
+      }
+    }
+  },
+  "imap": {
+    "name": "",
+    "source": "imap",
+    "config": {
+      "name": "",
+      "imap_host": "",
+      "imap_port": 993,
+      "imap_mailbox": [],
+      "poll_range": 30,
+      "credentials": {
+        "imap_username": "",
+        "imap_password": ""
+      }
+    }
+  },
+  "azure_devops": {
+    "name": "",
+    "source": "azure_devops",
+    "config": {
+      "base_url": "",
+      "organization": "",
+      "index_mode": "organization",
+      "projects": "",
+      "repositories": "",
+      "content_types": "both",
+      "credentials": {
+        "azure_devops_pat": ""
+      }
+    }
+  },
+  "bitbucket": {
+    "name": "",
+    "source": "bitbucket",
+    "config": {
+      "workspace": "",
+      "index_mode": "workspace",
+      "repository_slugs": "",
+      "projects": ""
+    },
+    "credentials": {
+      "bitbucket_api_token": ""
+    }
+  },
+  "zendesk": {
+    "name": "",
+    "source": "zendesk",
+    "config": {
+      "name": "",
+      "zendesk_content_type": "articles",
+      "credentials": {
+        "zendesk_subdomain": "",
+        "zendesk_email": "",
+        "zendesk_token": ""
+      }
+    }
+  },
+  "zotero": {
+    "name": "",
+    "source": "zotero",
+    "config": {
+      "zotero_user_id": "",
+      "storage_mode": "zotero_storage",
+      "webdav_url": "",
+      "batch_size": 4,
+      "credentials": {
+        "zotero_api_key": "",
+        "webdav_username": "",
+        "webdav_password": ""
+      }
+    }
+  },
+  "seafile": {
+    "name": "",
+    "source": "seafile",
+    "config": {
+      "seafile_url": "",
+      "sync_scope": "account",
+      "repo_id": "",
+      "sync_path": "",
+      "include_shared": true,
+      "batch_size": 100,
+      "credentials": {
+        "seafile_token": "",
+        "repo_token": ""
+      }
+    }
+  },
+  "mysql": {
+    "name": "",
+    "source": "mysql",
+    "config": {
+      "host": "localhost",
+      "port": 3306,
+      "database": "",
+      "query": "",
+      "content_columns": "",
+      "metadata_columns": "",
+      "id_column": "",
+      "timestamp_column": "",
+      "batch_size": 32,
+      "credentials": {
+        "username": "",
+        "password": ""
+      }
+    }
+  },
+  "postgresql": {
+    "name": "",
+    "source": "postgresql",
+    "config": {
+      "host": "localhost",
+      "port": 5432,
+      "database": "",
+      "query": "",
+      "content_columns": "",
+      "metadata_columns": "",
+      "id_column": "",
+      "timestamp_column": "",
+      "batch_size": 32,
+      "credentials": {
+        "username": "",
+        "password": ""
+      }
+    }
+  },
+  "bigquery": {
+    "name": "",
+    "source": "bigquery",
+    "config": {
+      "project_id": "",
+      "dataset_id": "",
+      "table_id": "",
+      "location": "",
+      "query": "",
+      "content_columns": "",
+      "metadata_columns": "",
+      "id_column": "",
+      "timestamp_column": "",
+      "batch_size": 100,
+      "page_size": 1000,
+      "maximum_bytes_billed": 1073741824,
+      "job_timeout_ms": 300000,
+      "use_query_cache": true,
+      "credentials": {
+        "service_account_json": ""
+      }
+    }
+  },
+  "onedrive": {
+    "name": "",
+    "source": "onedrive",
+    "config": {
+      "folder_path": "",
+      "batch_size": 2,
+      "credentials": {
+        "tenant_id": "",
+        "client_id": "",
+        "client_secret": ""
+      }
+    }
+  },
+  "outlook": {
+    "name": "",
+    "source": "outlook",
+    "config": {
+      "folder": "inbox",
+      "user_ids": "",
+      "batch_size": 2,
+      "credentials": {
+        "tenant_id": "",
+        "client_id": "",
+        "client_secret": ""
+      }
+    }
+  },
+  "salesforce": {
+    "name": "",
+    "source": "salesforce",
+    "config": {
+      "objects": "",
+      "api_version": "v59.0",
+      "batch_size": 2,
+      "credentials": {
+        "instance_url": "",
+        "client_id": "",
+        "client_secret": ""
+      }
+    }
+  },
+  "azure_blob": {
+    "name": "",
+    "source": "azure_blob",
+    "config": {
+      "auth_mode": "account_key",
+      "prefix": "",
+      "batch_size": 2,
+      "credentials": {
+        "account_name": "",
+        "account_key": "",
+        "connection_string": "",
+        "container_url": "",
+        "sas_token": "",
+        "container_name": ""
+      }
+    }
+  },
+  "rest_api": {
+    "name": "",
+    "source": "rest_api",
+    "config": {
+      "url": "",
+      "method": "GET",
+      "query_params": "",
+      "headers": "",
+      "auth_type": "none",
+      "auth_config": {},
+      "items_path": "",
+      "id_field": "",
+      "content_fields": "",
+      "metadata_fields": "",
+      "pagination_type": "none",
+      "pagination_config": {},
+      "poll_timestamp_field": "",
+      "request_body": "",
+      "max_pages": 1000,
+      "request_delay": 0.5,
+      "show_advanced": false,
+      "credentials": {
+        "api_key": "",
+        "token": "",
+        "username": "",
+        "password": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,1392 @@
+{
+  "revision": "b51d937a77d48f6891f045e231dab3a9fbfc185d",
+  "audit_date": "2026-11-25",
+  "guides": [
+    {
+      "path": "agent/accelerate_agent_question_answering.md",
+      "sha256": "42785dd808e3792709d141133f08b692028936ec28a6273e59bbfe00e0685710",
+      "bytes": 2007,
+      "headings": [
+        "# Improve Agent Response Time"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/agent_workflow/basic_component.md",
+      "sha256": "514b2c42b818a62ccec7d6633a155255784862ed98417c5038e77663b70c17d2",
+      "bytes": 17614,
+      "headings": [
+        "# Basic Component",
+        "## Begin Component",
+        "### Trigger Mode",
+        "### Webhook Configuration",
+        "### Opening Greeting",
+        "### Input Variables",
+        "## Agent Component",
+        "### Basic Configuration",
+        "### Prompt Configuration",
+        "### Tools and Sub-Agents",
+        "### Advanced Settings",
+        "## Retrieval Component",
+        "### Parameter Description",
+        "### Configuration Suggestions"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_live_workflow_run_and_publish",
+      "remaining": "A Begin/Message DSL created with the core editor runs, publishes, lists versions, and executes as a published agent. Other components, restoration, duplication, and lifecycle cases remain unverified."
+    },
+    {
+      "path": "agent/agent_workflow/data_manipulation_components.md",
+      "sha256": "7f773c45f529cc1a06eb564015dec5637167445bac49a10c502a6aa8ca7907eb",
+      "bytes": 11268,
+      "headings": [
+        "# Data Manipulation Components",
+        "## Code Component",
+        "### Minimal example",
+        "### Read the output",
+        "### If the test fails",
+        "## Text Processing Component",
+        "## Data Operations Component",
+        "## Variable Assigner Component",
+        "## List Operations Component",
+        "## Variable Aggregator Component"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/agent_workflow/dialogue_component.md",
+      "sha256": "745f2b8f72ed9f324d6ff1afa37bcb0d535f6dddbcce5fa1632d763c4395a2a2",
+      "bytes": 3506,
+      "headings": [
+        "# Dialogue Component",
+        "## Message Component",
+        "### Configuration Method",
+        "### Save to Memory",
+        "### Applicable Scenarios",
+        "### Output Result",
+        "## Await Response Component",
+        "### Configuration Method",
+        "### Example: collect appointment details"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_live_workflow_run_and_publish",
+      "remaining": "A Begin/Message DSL created with the core editor runs, publishes, lists versions, and executes as a published agent. Other components, restoration, duplication, and lifecycle cases remain unverified."
+    },
+    {
+      "path": "agent/agent_workflow/flow_components.md",
+      "sha256": "4fbba677c69832845e8a6013f379da88e8705ddabdf96b16dd8454186b2e4ade",
+      "bytes": 7516,
+      "headings": [
+        "# Flow Components",
+        "## Switch Component",
+        "### Configuration Method",
+        "### Example: route an order by quantity",
+        "## Iteration Component",
+        "### Configuration",
+        "### Example: label each color",
+        "## Loop Component",
+        "### Configuration Method",
+        "### Example: repeat three times",
+        "## Categorize Component",
+        "### Configuration Method",
+        "### Classification Recommendations",
+        "### Example: route a support request"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/agent_workflow/tool_components.md",
+      "sha256": "bcd939494a9be4cbb949df0f2917b61312cb8788e0e6aeb6c866a4d8f389780d",
+      "bytes": 47366,
+      "headings": [
+        "# Tool Components",
+        "## Tool Selection Suggestions",
+        "## Web Page and Information Retrieval",
+        "### Tavily Search",
+        "#### Parameter Description",
+        "#### Supported Parameter Values",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Tavily Extract",
+        "#### Parameter Description",
+        "#### Supported Parameter Values",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Querit Search",
+        "### Querit Contents",
+        "### Google",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### DuckDuckGo",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### SearXNG",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Keenable",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Sofya",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Search1API",
+        "#### Parameter Description",
+        "#### Supported Parameter Values",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Search1API Crawl",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Perplexity",
+        "#### Parameter Description",
+        "#### Supported Parameter Values",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### AnySearch",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### AnySearch Extract",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Wikipedia",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### GitHub",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "## Academic Literature Retrieval",
+        "### Google Scholar",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### ArXiv",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### PubMed",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### BGPT",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "## Data and Financial Queries",
+        "### Execute SQL",
+        "#### Parameter Description",
+        "#### Supported Values",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### Yahoo Finance",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### WenCai",
+        "#### Parameter Description",
+        "#### Supported Query Types",
+        "#### Configuration Example",
+        "#### Output Result",
+        "## Communication and External Systems",
+        "### Email",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "### MCP tools",
+        "### HTTP Request",
+        "#### Configuration",
+        "#### Configuration Example",
+        "#### Output Result",
+        "#### Example: request, response, and next step",
+        "## Content Generation and Automation",
+        "### Document Generator (DocGenerator)",
+        "#### Parameter Description",
+        "#### Configuration Example",
+        "#### Output Result",
+        "#### Example: generate a downloadable PDF"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/build_customer_support_agent.md",
+      "sha256": "11413925122bab64d5f71c8a98c9d4b139ed2e5b939105f76b2e0bf2669af9ae",
+      "bytes": 3376,
+      "headings": [
+        "# Use Case: Build a Customer Support Agent",
+        "## Prepare",
+        "## Build the workflow",
+        "### Product help branch",
+        "### Appointment branch",
+        "## Test"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/create_and_manage_workflows.md",
+      "sha256": "2e9d2b63feb6580a2db2b99d103bf8730062d913c994c927135004c2efa6851c",
+      "bytes": 3254,
+      "headings": [
+        "# Create and Manage Workflows",
+        "## Open the Workflow List",
+        "## Create from Blank Workflow",
+        "## Create from Template",
+        "## Search, Copy and Delete Workflow",
+        "## Save, Test and Publish"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_live_workflow_run_and_publish",
+      "remaining": "A Begin/Message DSL created with the core editor runs, publishes, lists versions, and executes as a published agent. Other components, restoration, duplication, and lifecycle cases remain unverified."
+    },
+    {
+      "path": "agent/embed_workflows_into_web_pages.md",
+      "sha256": "50df37d0da3653275ceaecb4f1dca5abc041fdbc41ad9ae86792fddf12b87ccd",
+      "bytes": 1647,
+      "headings": [
+        "# Embed Workflows into Web Pages",
+        "## Embed a Workflow into a Webpage"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Beta-token iframe links are implemented; appearance controls and public Begin-input forms are incomplete."
+    },
+    {
+      "path": "agent/import_and_export_workflows.md",
+      "sha256": "cce9b4a3b5d6df92bba4a32f606f98a126b70934f53d921cf0242d6ebc001631",
+      "bytes": 2134,
+      "headings": [
+        "# Import and Export Workflows",
+        "## Import Workflow",
+        "## Export Workflow",
+        "## Check Imported Dependencies"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_live_workflow_run_and_publish",
+      "remaining": "A Begin/Message DSL created with the core editor runs, publishes, lists versions, and executes as a published agent. Other components, restoration, duplication, and lifecycle cases remain unverified."
+    },
+    {
+      "path": "agent/ingestion_pipeline/configure_chunker_component.md",
+      "sha256": "02badb21554ff4455d88ba2a785f88529057468f622c4f27325f9a00439f4aab",
+      "bytes": 6298,
+      "headings": [
+        "# Configure the Chunker Component",
+        "## Token Chunker",
+        "## Title Chunker",
+        "## Table and image context for books, papers and manuals"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/configure_indexer_component.md",
+      "sha256": "134781e8754c62f37668236927f99318441821737e75c292113af47fd1e4e473",
+      "bytes": 2172,
+      "headings": [
+        "# Configure the Indexer Component",
+        "## Search method",
+        "## Filename embedding weight",
+        "## Field",
+        "## Embedding model",
+        "## Apply and Validate"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/configure_parser_component.md",
+      "sha256": "2f6d16bcc1ca5c9c5053cebc5248782b33fd7e2125c1f3125fb1f331f1bab4d1",
+      "bytes": 5114,
+      "headings": [
+        "# Configure the Parser Component",
+        "## Vision Enhancement",
+        "## PDF",
+        "## Image",
+        "## Other File Categories",
+        "## Output and Validation"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/configure_transformer_component.md",
+      "sha256": "3b381f9faed0bb905c107b456f61f56b4e8803955f603a55dc11e2d54541a8cc",
+      "bytes": 4431,
+      "headings": [
+        "# Configure the Transformer Component",
+        "## Open the Configuration Panel",
+        "## Configure Extraction Functions",
+        "## Configure Metadata",
+        "## Connect and Validate"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/connect_the_pipeline_to_a_knowledge_base.md",
+      "sha256": "f61e0c9489a1709f57d4bcc64089c5593c2070d00fcd23764ae1efc33811d358",
+      "bytes": 1891,
+      "headings": [
+        "# Connect the Pipeline to a Dataset {#connect-the-pipeline-to-a-knowledge-base}"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/create_ingestion_pipeline.md",
+      "sha256": "6792772fb518bafd777eda3fff4b47d8fdf96f38407e779618439eac3c9dda66",
+      "bytes": 5649,
+      "headings": [
+        "# Create an Ingestion Pipeline",
+        "## Create a Pipeline",
+        "## Start from a Template",
+        "## Start from a Built-in Pipeline",
+        "## Pipeline Canvas Toolbar",
+        "### Management Menu",
+        "## Publish and Apply a Pipeline",
+        "## Import and Export a Pipeline",
+        "## Sharing Scope"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/test_run.md",
+      "sha256": "f58cebb54047071148cba0519f9d145bdb949bb38eb339f586ae13862a0f9bae",
+      "bytes": 1701,
+      "headings": [
+        "# Validate the Pipeline"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/ingestion_pipeline/understand_core_ingestion_pipeline_components.md",
+      "sha256": "d68baff826eda2236223f4113ed1b6bddf654e7289aa6c2901a596bd1ea071b9",
+      "bytes": 3537,
+      "headings": [
+        "# Understand the Core Ingestion Pipeline Components",
+        "## Add and Connect Components",
+        "## Configure the Compiler Component"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/understand_workflow_canvas.md",
+      "sha256": "0dbee32a1ecabbc9e7f1b5973379afb613a70a5f33783574621d62a818c2df27",
+      "bytes": 7162,
+      "headings": [
+        "# Understand the Workflow Canvas",
+        "## Add Components",
+        "## Use Variables",
+        "## Canvas Toolbar",
+        "### Management Menu",
+        "### Test and Publish a Workflow",
+        "## Component Connection Rules",
+        "## Configuration Panel",
+        "## Sharing Scope"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "The node/connection forms replace the visual canvas. Advanced loop/iteration authoring and variable validation need functional tests."
+    },
+    {
+      "path": "agent/use_anysearch.md",
+      "sha256": "d05a4407da9f61212b5e11dc879e5a1d5e4ee2be75c926a55cbbb1a31dd6cea1",
+      "bytes": 6204,
+      "headings": [
+        "# Search with AnySearch",
+        "## Add AnySearch to an Agent",
+        "### Discover a vertical search",
+        "### Run independent searches together",
+        "## Use AnySearch as a Canvas component",
+        "## Read results and handle limits"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/use_anysearch_extract.md",
+      "sha256": "224498686a627d695f2045e69931db412a09645b53cbb130fe32eb232385bb38",
+      "bytes": 4118,
+      "headings": [
+        "# Read web pages with AnySearch Extract",
+        "## Let an Agent read a page",
+        "## Read a fixed URL in a workflow",
+        "## Handle errors and large pages"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "agent/workflow_overview.md",
+      "sha256": "0897dfc46ab94590a110adfbbf4d7a23e30e2bb356f3b58470db803459338b14",
+      "bytes": 1800,
+      "headings": [
+        "# Workflow Overview",
+        "## Purpose of Workflow",
+        "## Relationship Between Agent and Dataset Q&A {#relationship-between-agent-and-knowledge-base-qa}",
+        "## Try a complete workflow"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Workflow editor; Workflows & pipelines; Conversation tools",
+      "test_evidence": "test_workflow_edit_preserves_branches_and_other_parameters",
+      "remaining": "Execute, publish, debug, restore, cancel, and validate each component on the live server."
+    },
+    {
+      "path": "chat/Mutimodel_comparison_and_FAQ.md",
+      "sha256": "5ef0cf5e906dd626d1b7ae5f671ebf43203e6e046784a2aadc18ddc8734895a7",
+      "bytes": 2613,
+      "headings": [
+        "# Multi-model Comparison",
+        "# FAQ",
+        "## Do you support multiple rounds of dialogues, referencing previous dialogues as context for the current query?"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Chat; Conversation tools; Sharing & embeds",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Side-by-side comparison for up to three model overrides is not implemented."
+    },
+    {
+      "path": "chat/chat_configuration.md",
+      "sha256": "5584a80f761b9159a4ea048a2aef5b8b1fdaa8fd386c6e3c6a2f6a52b13c097c",
+      "bytes": 10054,
+      "headings": [
+        "# Chat Configuration",
+        "## Basic Configuration",
+        "### Model",
+        "### Opening Greeting",
+        "### Datasets",
+        "## Advanced Settings",
+        "### Shared Options",
+        "### Configure Web Search",
+        "## Naive Settings",
+        "### Empty Response",
+        "### Keyword Analysis",
+        "### System Prompt",
+        "### Retrieval Parameters",
+        "### Cross-Language Search",
+        "### Multi-Turn Optimization",
+        "### Variables",
+        "## Agentic Settings",
+        "## Select a Thinking Mode",
+        "## Use a Shared Dataset"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Chat; Conversation tools; Sharing & embeds",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Advanced fields use JSON; avatar/description and per-request web-search behavior need explicit coverage. Naive/Agentic mode is selectable but only Naive has a live test."
+    },
+    {
+      "path": "chat/feature_overview_and_creation.md",
+      "sha256": "9984fa16a947f945059ff8fd3ce524d180523d43a2ea53e7edec64740eae22c0",
+      "bytes": 4348,
+      "headings": [
+        "# Feature Overview and Creation",
+        "## Create a Chat",
+        "## Basic Information",
+        "## Configure a Chat",
+        "## Modify an Existing Chat"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Chat; Conversation tools; Sharing & embeds",
+      "test_evidence": "test_live_streamlit_datasets_and_chat_screens",
+      "remaining": "Name-only chat creation and a new session pass in Streamlit. Additional presentation/configuration fields remain incomplete or unverified."
+    },
+    {
+      "path": "chat/using_chat_sessions.md",
+      "sha256": "ce12ccc4ed3461073df46b9cadab3835c1823438f21cb3e110e62d9f03a580ba",
+      "bytes": 5389,
+      "headings": [
+        "# Using Chat Conversations",
+        "## Create and Manage conversations",
+        "## Send a Question",
+        "## Choose a Thinking Mode",
+        "## Use Web Search",
+        "## Upload Files",
+        "## Use Voice Input",
+        "## Embed into a Website"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Chat; Conversation tools; Sharing & embeds",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Integrated chat file attachments, voice input, request stop, session search/bulk delete, and per-message web search are missing or unverified. Agent attachments use a separate implemented path."
+    },
+    {
+      "path": "chatchannel/channel_access_and_configuration.md",
+      "sha256": "7b321611579e3964456814b59acc7bdd1fd3bd62c02781c6efc6ba9ac2392aab",
+      "bytes": 13571,
+      "headings": [
+        "# Channel Access and Configuration",
+        "## Discord",
+        "## DingTalk",
+        "## Feishu / Lark",
+        "## QQ Bot",
+        "## Telegram",
+        "## WeCom",
+        "## WhatsApp"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Account & team channel actions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Configure a real supported channel and verify delivery, permissions, and provider callbacks."
+    },
+    {
+      "path": "chatchannel/chat_channels_overview.md",
+      "sha256": "16935b67ac80ffca4a692627f8beb6a2d969c8d243874aaf2ca5f63b0330404e",
+      "bytes": 5848,
+      "headings": [
+        "# Chat Channels Overview"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Account & team channel actions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Configure a real supported channel and verify delivery, permissions, and provider callbacks."
+    },
+    {
+      "path": "chatchannel/connect_chat.md",
+      "sha256": "e999963bf278b8310c9c098780c4e6daaf690f91177c1166bf9b02f58a6e28f8",
+      "bytes": 1103,
+      "headings": [
+        "# Connect Chat"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Account & team channel actions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Configure a real supported channel and verify delivery, permissions, and provider callbacks."
+    },
+    {
+      "path": "chatchannel/faq.md",
+      "sha256": "8afc84daf89bc622731750b688f174462796d1c16b7aa2e7caa5dbec199aed91",
+      "bytes": 1325,
+      "headings": [
+        "# FAQ",
+        "## The Channel Is Saved Successfully but Does Not Reply",
+        "## The Bot Cannot Start",
+        "## Messages Can Be Received but Replies Fail",
+        "## The WhatsApp QR Code Is Not Displayed"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Account & team channel actions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Configure a real supported channel and verify delivery, permissions, and provider callbacks."
+    },
+    {
+      "path": "data_source/add_to_knowledge_base_and_sync.md",
+      "sha256": "a01d77102438ffd2ef6332376c3761518053603b79f3ff360e080a718ede0953",
+      "bytes": 2777,
+      "headings": [
+        "# Link and Sync a Data Source {#add-a-data-source-to-a-knowledge-base-and-synchronization-and-updates}",
+        "## Add a Data Source to a Dataset {#add-a-data-source-to-a-knowledge-base}",
+        "## Synchronization and Updates"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Connectors with source presets",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Authenticate each selected external source, synchronize documents, and verify scheduling and error recovery."
+    },
+    {
+      "path": "data_source/data_source_categories_and_selection.md",
+      "sha256": "cdcd7fa15684aaa285704f670db5bc967248a1fbcea38883e6c6fa4f9c031af8",
+      "bytes": 3060,
+      "headings": [
+        "# Data Source Categories and Selection"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Connectors with source presets",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Authenticate each selected external source, synchronize documents, and verify scheduling and error recovery."
+    },
+    {
+      "path": "data_source/data_source_configuration.md",
+      "sha256": "efc0d4df039be93ce0bd36b612b387c652ccab770e095421349927b4de7d29b2",
+      "bytes": 50433,
+      "headings": [
+        "# Data Source Configuration",
+        "## Confluence",
+        "## Notion",
+        "## Google Drive",
+        "## OneDrive",
+        "## SharePoint",
+        "## Box",
+        "## Dropbox",
+        "## SeaFile",
+        "## S3",
+        "## Google Cloud Storage",
+        "## Oracle Storage",
+        "## R2",
+        "## Azure Blob Storage",
+        "## MySQL",
+        "## PostgreSQL",
+        "## BigQuery",
+        "## GitHub",
+        "## GitLab",
+        "## Bitbucket",
+        "## Azure DevOps",
+        "## Jira",
+        "## Asana",
+        "## Gmail",
+        "## Outlook",
+        "## IMAP",
+        "## Microsoft Teams",
+        "## Slack",
+        "## Discord",
+        "## Dingtalk AI Table",
+        "## Zendesk",
+        "## Moodle",
+        "## REST API",
+        "## Xquik",
+        "## RSS",
+        "## Sitemap",
+        "## WebDAV",
+        "## Airtable",
+        "## Salesforce",
+        "## Zotero"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Connectors with source presets",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Authenticate each selected external source, synchronize documents, and verify scheduling and error recovery."
+    },
+    {
+      "path": "data_source/overview_and_page_management.md",
+      "sha256": "1a2ee88b9fc120e594ce769bcefb75c015f1ab3d9043e42f49a48e46e9b990c4",
+      "bytes": 5938,
+      "headings": [
+        "# Data Source Overview and Page Management",
+        "## Data Source Overview",
+        "## Data Source Page Management",
+        "### Enter the Data Source Page",
+        "### Create a Data Source Connection",
+        "### Manage Connected Data Sources",
+        "### Set a Connected Data Source",
+        "### View Connected Data Source Logs"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Connectors with source presets",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Authenticate each selected external source, synchronize documents, and verify scheduling and error recovery."
+    },
+    {
+      "path": "dataset/accelerate_doc_indexing.mdx",
+      "sha256": "bfa24ac28983f06941d5b1c7db1fe181f209fc75267651d6a76f47f2112a9d80",
+      "bytes": 1247,
+      "headings": [
+        "# Accelerate Indexing"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/artifacts_knowledge_artifact_generation_and_management.md",
+      "sha256": "2f44fd14e9547e57f2e8dac7d1bbd09401d8b4fb0ec807724b85f587ee6ad42e",
+      "bytes": 1103,
+      "headings": [
+        "# Artifacts: Knowledge Artifact Generation and Management"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/chunk_parsing_results_and_knowledge_fragment_management.md",
+      "sha256": "6f3d470519a6a0acccd1251372d052dff110c0e6dfbfd8631a8da5c98fb9b5b1",
+      "bytes": 5044,
+      "headings": [
+        "# Chunk: Parsing Results and Knowledge Fragment Management",
+        "## View Parsing Results",
+        "## View Chunk List",
+        "## Search and Filter Chunk",
+        "### View Chunk Details",
+        "### Edit Chunk",
+        "### Add Chunk",
+        "### Enable and Disable Chunk",
+        "### Delete Chunk"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Generated chunks and known content pass; editing, disabling, and regeneration remain unverified."
+    },
+    {
+      "path": "dataset/configuration.md",
+      "sha256": "095c5b6669028d00ade2a0f1ce30b86a7e6115878e40fb331f61c8306978b9ae",
+      "bytes": 33774,
+      "headings": [
+        "# Configuration",
+        "## Basic Information",
+        "## Parsing Method",
+        "### Built-in Parsing",
+        "### Built-in Parsing Configuration",
+        "#### Parser Configuration",
+        "##### Vision Enhancement",
+        "##### PDF Parsing",
+        "##### Table Parsing",
+        "##### Image Parsing",
+        "##### Markdown Parsing",
+        "##### HTML Parsing",
+        "##### DOC Parsing",
+        "##### DOCX Parsing",
+        "##### PPTX Parsing",
+        "##### Audio Parsing",
+        "#### Chunker Configuration",
+        "##### General Chunker",
+        "##### Title Chunker",
+        "###### Hierarchy",
+        "###### Group",
+        "#### Extractor Configuration",
+        "##### Model",
+        "##### Auto keywords",
+        "##### Auto-question",
+        "##### Tags",
+        "##### Summary",
+        "##### Metadata",
+        "#### Indexer Configuration",
+        "### Custom Ingestion Pipeline",
+        "### Auto Metadata: Automatic Metadata Configuration",
+        "#### Generation: Custom Metadata Generation",
+        "#### Built-in: Built-in Metadata",
+        "### Table Column Role Configuration",
+        "#### Auto",
+        "#### Manual",
+        "### Associated Data Sources",
+        "## Sharing Scope"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/dataset_list_and_creation.md",
+      "sha256": "1188e7e08bc65cbec9626d7b68801b4bf60310b09b9465e35b2fd59d161465d5",
+      "bytes": 1863,
+      "headings": [
+        "# Dataset List and Creation",
+        "## Create Dataset",
+        "## View Dataset List"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Dataset creation and selection pass through SDK and Streamlit against the real server."
+    },
+    {
+      "path": "dataset/dataset_overview.md",
+      "sha256": "5e3c9aa37efa9aaddce07c942a8cb901cc51b82c928a1a17ebce328a22ae9a67",
+      "bytes": 3586,
+      "headings": [
+        "# Dataset Overview",
+        "## What Is a Dataset",
+        "## Basic Information",
+        "## Dataset Page Overview"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/files_dataset_document_management.md",
+      "sha256": "5487b1c90dca65318baca99c199cfed5066c6f63a9496ca27d53808f427dbaac",
+      "bytes": 8788,
+      "headings": [
+        "# Files: Dataset Document Management",
+        "## Document Management Overview",
+        "## Document List",
+        "## Add Documents",
+        "### Upload Local Documents",
+        "### Add Documents from an Associated Data Source",
+        "### Add Documents from File",
+        "## Parse Documents",
+        "### Start Parsing",
+        "### View Parsing Status",
+        "### Parse Again",
+        "### Change the Parsing Method of a Single Document",
+        "## Search and Filter Documents",
+        "## Batch Operations",
+        "## Single-Document Operations",
+        "### View and Manage Documents",
+        "### Enable and Disable Documents",
+        "### Delete Documents"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Original upload/download and asynchronous TXT parsing pass; broader file management remains unverified."
+    },
+    {
+      "path": "dataset/logs.md",
+      "sha256": "d156515a35028d9c63b9b3b6dc755642acaf88268f2ad52afd8ba8dfb771b536",
+      "bytes": 4691,
+      "headings": [
+        "# Logs",
+        "## Log Overview",
+        "## Document Logs",
+        "## Dataset-Level Logs",
+        "## Data Source Logs",
+        "## Log Troubleshooting Suggestions"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/metadata_management.md",
+      "sha256": "b903894c2241209b8b464281648e96a1caf2a8a22ffa8f9bd1530b4bfee8b6fa",
+      "bytes": 3676,
+      "headings": [
+        "# Metadata: Metadata Management",
+        "## Metadata Overview",
+        "## View and Manage Metadata",
+        "## Add Metadata",
+        "## Automatically Generate Metadata",
+        "## Use Metadata to Filter Documents",
+        "## Metadata and Retrieval"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/notes_and_faqs.md",
+      "sha256": "ba3b56229c7a10f0b65f77544ce8a2ab07ea62e0d87b2c09e1520b26649460a0",
+      "bytes": 9522,
+      "headings": [
+        "# Notes and FAQs",
+        "## Do I Need to Parse Again After Modifying Parsing Configuration?",
+        "## When Do Metadata Changes Take Effect?",
+        "## What Should I Do If Document Parsing Fails?",
+        "## Why Does the Log Show \"File not found in object storage.\"?",
+        "## What Should I Do If Retrieval Testing Cannot Retrieve Content?",
+        "## Why Can't I See Artifacts?",
+        "## Run Retrieval Testing",
+        "### Prerequisites",
+        "### Configuration",
+        "#### Similarity Threshold",
+        "#### Keyword Similarity Weight",
+        "#### Rerank Model",
+        "#### Use Knowledge Graph",
+        "#### Cross-Language Search",
+        "#### Test Text",
+        "### Operation Steps",
+        "### FAQ",
+        "#### Is an LLM Used When the Use Knowledge Graph Switch Is Enabled?",
+        "#### Why does it take longer for RAGFlow to parse a document than LangChain?",
+        "## Best Practices: Index Acceleration"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_upload_preserves_binary_and_parse_is_nonblocking",
+      "remaining": "Exercise the guide-specific advanced settings, filters, artifacts, metadata, and failure paths on a live server."
+    },
+    {
+      "path": "dataset/retrieval_testing.md",
+      "sha256": "8b28d9fd9c1aea73758d20131225e31f0c832dd2776e0a545fe2faf6ba211471",
+      "bytes": 6762,
+      "headings": [
+        "# Retrieval Testing: Retrieval Test",
+        "## Retrieval Testing Overview",
+        "## Configure Retrieval Parameters",
+        "## Execute Retrieval Testing",
+        "## View Retrieval Results",
+        "## Adjust Retrieval Results"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Datasets; Knowledge operations",
+      "test_evidence": "test_live_ingestion_retrieval_chat_and_persistence",
+      "remaining": "Hybrid retrieval returns the known fact; metadata, reranking, languages, and graph cases remain unverified."
+    },
+    {
+      "path": "file/batch_move_and_delete.md",
+      "sha256": "10af3a872af5a0d026306c18cbbc349919a6cb03b0f0d358a1f7dce02cef9182",
+      "bytes": 1259,
+      "headings": [
+        "# Batch Move and Delete",
+        "## Batch Move",
+        "## Batch Delete"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Files management forms",
+      "test_evidence": "test_multipart_upload_and_binary_download",
+      "remaining": "Run folder trees, move, rename, history, and dataset linking on live storage."
+    },
+    {
+      "path": "file/file.md",
+      "sha256": "48b32c3bf4191a66f55fe5ce6998bfa9ef7f0a8a43f1867e00a5ef7a0b4a997b",
+      "bytes": 2706,
+      "headings": [
+        "# Files and Folders",
+        "## Files and Folders",
+        "## Create Folder",
+        "## Upload Files or Folders",
+        "### Upload File",
+        "### Upload Folder"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Files management forms",
+      "test_evidence": "test_multipart_upload_and_binary_download",
+      "remaining": "Run folder trees, move, rename, history, and dataset linking on live storage."
+    },
+    {
+      "path": "file/file_operations.md",
+      "sha256": "a548dc8ec3f1ebdfa4182fa2ef11026a7f5ee6b628ebec52e7b4eefa4f2bd50e",
+      "bytes": 1757,
+      "headings": [
+        "# File Operations"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Files management forms",
+      "test_evidence": "test_multipart_upload_and_binary_download",
+      "remaining": "Folder-upload hierarchy and inline preview require additional UI work; existing generic file operations are not yet live-tested."
+    },
+    {
+      "path": "file/link_dataset.md",
+      "sha256": "e454c8be4fa66cc73426c3ac513eada22a26838d27bebc955bcb5e41e8b5d1ed",
+      "bytes": 1374,
+      "headings": [
+        "# Link Dataset {#link-knowledge-base}",
+        "## Link a Single File",
+        "## Batch Link"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Files management forms",
+      "test_evidence": "test_multipart_upload_and_binary_download",
+      "remaining": "Run folder trees, move, rename, history, and dataset linking on live storage."
+    },
+    {
+      "path": "knowledge_compilation/apply_knowledge_compilation_template.md",
+      "sha256": "5ef6a394587c0e40b73d563124dbb55706ebacde6efc47d691e4123d1b5335fa",
+      "bytes": 6957,
+      "headings": [
+        "# Apply a Knowledge Compilation Template",
+        "## Configure the Ingestion Pipeline",
+        "## Apply the Pipeline in Dataset",
+        "## View Knowledge Artifacts",
+        "## Knowledge Artifact Check",
+        "## Update Knowledge Artifacts"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Skills and compilation; Knowledge operations",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run each compiler template, bind its published version, parse documents, inspect artifacts, and check regeneration."
+    },
+    {
+      "path": "knowledge_compilation/basic_information_configuration.md",
+      "sha256": "0af5b1ecbd2a1c8180455b2ab6f825430a93686d3bbb4717a670a836bba4ed61",
+      "bytes": 3830,
+      "headings": [
+        "# Basic Information Configuration",
+        "## Template Name",
+        "## Template Description",
+        "## Open the Template Editor",
+        "## Template",
+        "## Global Rules",
+        "## Re-chunk parser output"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Skills and compilation; Knowledge operations",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run each compiler template, bind its published version, parse documents, inspect artifacts, and check regeneration."
+    },
+    {
+      "path": "knowledge_compilation/built_in_templates_and_dedicated_configuration.md",
+      "sha256": "c72b1dcd67db068da18ee8add7657618d64651f885dc4f0205b1bd8853097a6d",
+      "bytes": 40396,
+      "headings": [
+        "# Built-In Templates and Dedicated Configuration",
+        "## Graph",
+        "### Global Rules",
+        "### Re-chunk parser output",
+        "### EntitySpecification",
+        "### RelationSpecification",
+        "### Configuration Recommendations",
+        "## Tree",
+        "### Global Rules",
+        "### Summarization Prompt",
+        "#### Claim Extraction Prompt",
+        "### Maximum Tokens",
+        "### Clustering Threshold",
+        "### Clustering Ratio",
+        "#### Re-chunk by Tree Leaves",
+        "## PageIndex",
+        "### Global Rules",
+        "### Re-chunk parser output",
+        "### EntitySpecification",
+        "### RelationSpecification",
+        "### Configuration Description",
+        "## Mindmap",
+        "### Global Rules",
+        "### Re-chunk parser output",
+        "### EntitySpecification",
+        "### RelationSpecification",
+        "### Node Configuration Description",
+        "## Timeline",
+        "### Global Rules",
+        "### Re-chunk parser output",
+        "### EntitySpecification",
+        "### RelationSpecification",
+        "### Configuration Recommendations",
+        "## Wiki",
+        "### Global Rules",
+        "### Wiki mode",
+        "### EntitySpecification",
+        "### RelationSpecification",
+        "### ClaimSpecification",
+        "### ConceptSpecification",
+        "### Blueprint",
+        "### Example Preview",
+        "### Configuration Recommendations"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Skills and compilation; Knowledge operations",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run each compiler template, bind its published version, parse documents, inspect artifacts, and check regeneration."
+    },
+    {
+      "path": "knowledge_compilation/faq.md",
+      "sha256": "2565a154ccc72d1139cbc45c5a8f83647937ba7363fae8662ec74b8cfed5a0ae",
+      "bytes": 4233,
+      "headings": [
+        "# FAQ",
+        "## 1. Why can't I see Wiki in Artifacts after knowledge compilation is complete?",
+        "## 2. Why are no corresponding knowledge artifacts generated after knowledge compilation?",
+        "## 3. Why is the generated knowledge artifact incomplete or inconsistent with expectations?",
+        "## 4. Will already generated knowledge artifacts update automatically after I modify a knowledge compilation template?",
+        "## 5. Can I use different knowledge compilation templates for the same document?",
+        "## 6. What is the difference between \"Re-chunk parser output\" and Chunker?",
+        "## 7. Why do results differ when the same document uses different models?",
+        "## 8. What should I adjust first when the knowledge compilation result is unsatisfactory?"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Skills and compilation; Knowledge operations",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run each compiler template, bind its published version, parse documents, inspect artifacts, and check regeneration."
+    },
+    {
+      "path": "knowledge_compilation/overview.md",
+      "sha256": "080552d29c9ee78dae0151f7b64bda1deed4a69cf9e775d1f63687930c790783",
+      "bytes": 6927,
+      "headings": [
+        "# Overview",
+        "## Core Concepts",
+        "## Template Selection Recommendations",
+        "## Preparation Before Starting",
+        "## Standard Workflow"
+      ],
+      "acceptance_status": "Unverified live",
+      "ui": "Skills and compilation; Knowledge operations",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run each compiler template, bind its published version, parse documents, inspect artifacts, and check regeneration."
+    },
+    {
+      "path": "memory/configure_memory.md",
+      "sha256": "a67f0cf1fb41980d819e221fef6ba06e3fd48e097e52efb679b94b7dcb9549ac",
+      "bytes": 4795,
+      "headings": [
+        "# Configure Memory",
+        "### Basic Information",
+        "### Memory Type",
+        "### Memory Size",
+        "### Advanced Settings",
+        "## Sharing Scope"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Memory workspace; workflow JSON/node editing",
+      "test_evidence": "test_memory_search_and_append_target_only_selected_memory",
+      "remaining": "The configuration form exposes a subset by default; further backend-supported fields can be supplied as JSON. Model/type mutation rules need live checks."
+    },
+    {
+      "path": "memory/connect_to_an_agent.md",
+      "sha256": "cba911f7ab8b2e0c162b3f4a755ac064cdf9e5c86c0494d6749ae8c8a9cc00c0",
+      "bytes": 1960,
+      "headings": [
+        "# Connect to an Agent",
+        "### Write Agent Messages to Memory",
+        "### Let an Agent Retrieve from Memory"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Memory workspace; workflow JSON/node editing",
+      "test_evidence": "test_memory_search_and_append_target_only_selected_memory",
+      "remaining": "Create real memories; verify extraction, filtering, forgetting, updates, and agent user-ID isolation."
+    },
+    {
+      "path": "memory/create_memory.md",
+      "sha256": "9c846e5c51189cceffcadff06c502363b85c0dd683eef110939df0994c3ab193",
+      "bytes": 875,
+      "headings": [
+        "# Memory",
+        "## Create Memory"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Memory workspace; workflow JSON/node editing",
+      "test_evidence": "test_memory_search_and_append_target_only_selected_memory",
+      "remaining": "Create real memories; verify extraction, filtering, forgetting, updates, and agent user-ID isolation."
+    },
+    {
+      "path": "memory/message_page.md",
+      "sha256": "ab50e2bb2256131a00ddd7810e9e6b51f2b511ff863d58ca2c1f950390ff7f58",
+      "bytes": 1979,
+      "headings": [
+        "# Message Page",
+        "### Message Fields"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Memory workspace; workflow JSON/node editing",
+      "test_evidence": "test_memory_search_and_append_target_only_selected_memory",
+      "remaining": "Create real memories; verify extraction, filtering, forgetting, updates, and agent user-ID isolation."
+    },
+    {
+      "path": "models/deploy_local_llm.mdx",
+      "sha256": "ddb72769ef248728bc5ef1ecbd884218568e5540546b5ad462071d069a407813",
+      "bytes": 10542,
+      "headings": [
+        "# Deploy Local Models",
+        "## Before You Begin",
+        "## Deploy MiniCPM5-2B Using Ollama",
+        "### 1. Start Ollama Using Docker",
+        "### 2. Pull MiniCPM5-2B",
+        "### 3. Test the Ollama Chat Model",
+        "### 4. Make Ollama Accessible to RAGFlow",
+        "### 5. Add Ollama to RAGFlow",
+        "### 6. Use the Models in RAGFlow",
+        "## Deploy MiniCPM5-2B Using vLLM",
+        "### 1. Install vLLM",
+        "### 2. Start MiniCPM5-2B",
+        "### 3. Verify the vLLM Server",
+        "### 4. Make vLLM Accessible to RAGFlow",
+        "### 5. Add vLLM to RAGFlow"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Models & providers; isolated local Ollama deployment",
+      "test_evidence": "test_live_storage_health_and_models",
+      "remaining": "Test other providers, credential failures, rerankers, speech/vision models, and hardware deployment variants."
+    },
+    {
+      "path": "models/llm_api_key_setup.md",
+      "sha256": "6ef0999a081b16731a38853a3bd0e620113a411aeddbe56a96b17bba6ac77fb9",
+      "bytes": 10853,
+      "headings": [
+        "# Configure Model Providers",
+        "## Get a Model Provider API Key",
+        "## Add a Model Provider Instance",
+        "### Select a Model Provider",
+        "### Create a Model Provider Instance and Configure Connection Information",
+        "#### Amazon Bedrock API keys",
+        "## Add Models to an Instance",
+        "### Add Models from the List",
+        "### Add a Custom Model",
+        "### Verify Models",
+        "## Set Default Models",
+        "### Decision Model",
+        "## Model Types and Usage"
+      ],
+      "acceptance_status": "Partial live",
+      "ui": "Models & providers; isolated local Ollama deployment",
+      "test_evidence": "test_live_storage_health_and_models",
+      "remaining": "Test other providers, credential failures, rerankers, speech/vision models, and hardware deployment variants."
+    },
+    {
+      "path": "search/create_search.md",
+      "sha256": "a892b2e62f769a8b71dfd74909bcc854ab0b8148f3c795debbe2a706608a445e",
+      "bytes": 1125,
+      "headings": [
+        "# Create a Search"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Search applications; Retrieval",
+      "test_evidence": "test_retrieval_forwards_hybrid_and_graph_options",
+      "remaining": "Run saved search settings and AI summary, related-search, and mind-map behavior with configured models."
+    },
+    {
+      "path": "search/faq.md",
+      "sha256": "1d04f5d6960f28b4f9efba66d3d3055a27799baab99e1474aa9bc18dfa7e85d0",
+      "bytes": 2704,
+      "headings": [
+        "# FAQ"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Search applications; Retrieval",
+      "test_evidence": "test_retrieval_forwards_hybrid_and_graph_options",
+      "remaining": "Run saved search settings and AI summary, related-search, and mind-map behavior with configured models."
+    },
+    {
+      "path": "search/search_settings.md",
+      "sha256": "1d0b1c85a9e7ee0abe2bb122210522911d7c3a11fee9ba4576343503d10a303f",
+      "bytes": 6329,
+      "headings": [
+        "# Search Settings",
+        "## Datasets",
+        "## Metadata",
+        "## Similarity threshold",
+        "## Keyword similarity weight",
+        "## Rerank candidates",
+        "## Rerank model",
+        "## Model",
+        "## Model Settings",
+        "## AI summary",
+        "## Enable related search",
+        "## Show query mindmap"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Search applications; Retrieval",
+      "test_evidence": "test_retrieval_forwards_hybrid_and_graph_options",
+      "remaining": "Run saved search settings and AI summary, related-search, and mind-map behavior with configured models."
+    },
+    {
+      "path": "team/resource_sharing/resource_sharing_and_permissions.md",
+      "sha256": "64445a1f8ca98bf5dd92ac587d54804a960bccdbe7b07e76f36da0eac18b4350",
+      "bytes": 4195,
+      "headings": [
+        "# Resource Sharing and Permissions",
+        "## Sharing Scope",
+        "### Find the Sharing Setting",
+        "## Access Rules",
+        "### When Access Ends",
+        "## Member Permissions",
+        "### Dataset Permissions",
+        "### Other Resource Permissions",
+        "#### Why Can I See a Button but Not Complete the Action?"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    },
+    {
+      "path": "team/resource_sharing/use_agent_with_your_team.md",
+      "sha256": "444e3c6d9c20663a08fe7f0a37cd8194161b415f6656c872ff0149719c078c21",
+      "bytes": 2056,
+      "headings": [
+        "# Use Agent with Your Team",
+        "## Workflow Member Permissions",
+        "### Models Used by Shared Workflows",
+        "### Drafts and Published Versions",
+        "## Ingestion Pipeline Member Permissions"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    },
+    {
+      "path": "team/resource_sharing/use_datasets_with_your_team.md",
+      "sha256": "1d0332dcf473f38e7b3bb52f18274fd0d2a5d3f40f0d0e526e3850d914d5063e",
+      "bytes": 1663,
+      "headings": [
+        "# Use Datasets with Your Team",
+        "## Parse Files as a Team Member",
+        "## Use a Shared Dataset in Chat"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    },
+    {
+      "path": "team/resource_sharing/use_memories_with_your_team.md",
+      "sha256": "f48a142df7eee6bda8bf6dfcec544c8281ffaa4056e5be24abff312ff758dbdc",
+      "bytes": 1148,
+      "headings": [
+        "# Use Memories with Your Team",
+        "## Forget Messages or Delete a Memory",
+        "## Models Used by Shared Memories"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    },
+    {
+      "path": "team/team_management/join_and_leave_teams.md",
+      "sha256": "f61c38cfd5c08f294a4e2a845974b57087c08ee7b1de407c195e829f5eb0a4c4",
+      "bytes": 4013,
+      "headings": [
+        "# Join and Leave Teams",
+        "## View Joined Teams",
+        "## Accept or Decline an Invitation",
+        "## Leave a Team",
+        "## Common Questions",
+        "### Why Can't an Invited User See Shared Resources?",
+        "### Why Can I Only See Some Datasets After Joining a Team?",
+        "### Why Does My Own Workspace Appear in Joined Teams?",
+        "### Does Leaving a Team Delete My Account or Files?"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    },
+    {
+      "path": "team/team_management/manage_team_members.md",
+      "sha256": "f4c07a4fe1a2f313400319b9eb4d93f1600d76713f6b9077f03c02ac8ea04fa9",
+      "bytes": 3848,
+      "headings": [
+        "# Manage Team Members",
+        "## Open the Team Page",
+        "## View Members",
+        "## Invite Members",
+        "### If the Invitation Fails",
+        "## Remove Members or Cancel Invitations"
+      ],
+      "acceptance_status": "Contract/UI only",
+      "ui": "Account & team; dataset/workflow/memory permissions",
+      "test_evidence": "test_all_configured_operations_match_pinned_backend_routes",
+      "remaining": "Run invite/accept/decline/leave and owner/member access tests with independent real accounts."
+    }
+  ]
+}

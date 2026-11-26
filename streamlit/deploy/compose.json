@@ -1,0 +1,539 @@
+{
+  "name": "ragflow-streamlit-local",
+  "networks": {
+    "ragflow": {
+      "name": "ragflow_ragflow",
+      "driver": "bridge"
+    }
+  },
+  "services": {
+    "ragflow-cpu": {
+      "restart": "unless-stopped",
+      "command": [
+        "--enable-adminserver",
+        "--init-superuser"
+      ],
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9000",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "infiniflow/ragflow:v1.0.0",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 65535,
+          "hard": 65535
+        },
+        "nproc": {
+          "soft": 65535,
+          "hard": 65535
+        }
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "../.runtime/ragflow/logs",
+          "target": "/ragflow/logs"
+        }
+      ],
+      "depends_on": {
+        "es01": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "mysql": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "minio": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "kvrocks": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "nats": {
+          "condition": "service_started",
+          "required": true
+        },
+        "clickhouse": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "ports": [
+        {
+          "target": 80,
+          "published": "18080",
+          "host_ip": "127.0.0.1",
+          "protocol": "tcp"
+        },
+        {
+          "target": 9380,
+          "published": "9380",
+          "host_ip": "127.0.0.1",
+          "protocol": "tcp"
+        },
+        {
+          "target": 9381,
+          "published": "9381",
+          "host_ip": "127.0.0.1",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "es01": {
+      "restart": "unless-stopped",
+      "environment": {
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "bootstrap.memory_lock": "false",
+        "cluster.routing.allocation.disk.watermark.flood_stage": "2gb",
+        "cluster.routing.allocation.disk.watermark.high": "3gb",
+        "cluster.routing.allocation.disk.watermark.low": "5gb",
+        "discovery.type": "single-node",
+        "node.name": "es01",
+        "xpack.security.enabled": "true",
+        "xpack.security.http.ssl.enabled": "false",
+        "xpack.security.transport.ssl.enabled": "false",
+        "ES_JAVA_OPTS": "-Xms1g -Xmx1g"
+      },
+      "image": "elasticsearch:8.11.3",
+      "mem_limit": "8073741824",
+      "networks": {},
+      "tmpfs": [
+        "/tmp:mode=1777,size=512m"
+      ],
+      "ulimits": {
+        "memlock": {
+          "soft": -1,
+          "hard": -1
+        },
+        "nofile": {
+          "soft": 65536,
+          "hard": 65536
+        }
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "esdata01",
+          "target": "/usr/share/elasticsearch/data",
+          "volume": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "curl -fsS -u \"elastic:$${ELASTIC_PASSWORD}\" http://localhost:9200/_cluster/health >/dev/null"
+        ],
+        "timeout": "10s",
+        "interval": "10s",
+        "retries": 120
+      }
+    },
+    "mysql": {
+      "restart": "unless-stopped",
+      "command": [
+        "--max_connections=1000",
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci",
+        "--default-authentication-plugin=mysql_native_password",
+        "--tls_version=TLSv1.2,TLSv1.3",
+        "--init-file=/data/application/init.sql",
+        "--binlog_expire_logs_seconds=604800",
+        "--innodb-flush-log-at-trx-commit=1",
+        "--sync-binlog=1",
+        "--innodb-buffer-pool-size=1G",
+        "--innodb-io-capacity=2000",
+        "--innodb-io-capacity-max=4000",
+        "--innodb-redo-log-capacity=1G"
+      ],
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9900",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MYSQL_ROOT_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "mysql:8.0.40",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 65536,
+          "hard": 65536
+        }
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "mysql_data",
+          "target": "/var/lib/mysql",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "./init.sql",
+          "target": "/data/application/init.sql"
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-uroot",
+          "-p${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}"
+        ],
+        "timeout": "2s",
+        "interval": "1s",
+        "retries": 60,
+        "start_period": "30s"
+      }
+    },
+    "minio": {
+      "restart": "unless-stopped",
+      "command": [
+        "server",
+        "--console-address",
+        ":9001",
+        "/data"
+      ],
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9900",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_ROOT_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_ROOT_USER": "rag_flow",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "pgsty/silo:RELEASE.2026-08-06T00-00-00Z",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 65536,
+          "hard": 65536
+        }
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "minio_data",
+          "target": "/data",
+          "volume": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "curl",
+          "-f",
+          "http://localhost:9000/minio/health/live"
+        ],
+        "timeout": "10s",
+        "interval": "10s",
+        "retries": 120
+      }
+    },
+    "kvrocks": {
+      "restart": "unless-stopped",
+      "entrypoint": [
+        "/bin/sh",
+        "/etc/kvrocks/entrypoint.sh"
+      ],
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9900",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "apache/kvrocks:2.16.0",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 65536,
+          "hard": 65536
+        }
+      },
+      "user": "0:0",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "kvrocks_data",
+          "target": "/var/lib/kvrocks",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "./kvrocks-entrypoint.sh",
+          "target": "/etc/kvrocks/entrypoint.sh",
+          "read_only": true
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "redis-cli",
+          "-a",
+          "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+          "ping"
+        ],
+        "timeout": "10s",
+        "interval": "10s",
+        "retries": 120
+      }
+    },
+    "nats": {
+      "restart": "unless-stopped",
+      "command": [
+        "-js",
+        "-sd",
+        "/data",
+        "--http_port",
+        "8222"
+      ],
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9900",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "nats:2.14.2",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 65536,
+          "hard": 65536
+        }
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "nats_data",
+          "target": "/data",
+          "volume": {}
+        }
+      ]
+    },
+    "clickhouse": {
+      "restart": "unless-stopped",
+      "environment": {
+        "ADMIN_DEFAULT_PASSWORD": "${ADMIN_DEFAULT_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_DATABASE": "ragflow",
+        "CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT": "1",
+        "CLICKHOUSE_HOST": "clickhouse",
+        "CLICKHOUSE_PASSWORD": "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "CLICKHOUSE_TCP_PORT": "9900",
+        "CLICKHOUSE_USER": "ragflow",
+        "DB_TYPE": "mysql",
+        "DOC_ENGINE": "elasticsearch",
+        "ELASTIC_PASSWORD": "${ELASTIC_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "ENABLE_REGISTER": "1",
+        "ES_HOST": "es01",
+        "KVROCKS_HOST": "kvrocks",
+        "KVROCKS_PORT": "6379",
+        "MINIO_HOST": "minio",
+        "MINIO_PASSWORD": "${MINIO_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "MINIO_PORT": "9000",
+        "MINIO_USER": "rag_flow",
+        "MYSQL_DBNAME": "rag_flow",
+        "MYSQL_HOST": "mysql",
+        "MYSQL_MAX_PACKET": "1073741824",
+        "MYSQL_PASSWORD": "${MYSQL_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "NATS_HOST": "nats",
+        "REDIS_PASSWORD": "${REDIS_PASSWORD:?Run python scripts/local_backend.py start first}",
+        "REGISTER_ENABLED": "1",
+        "TZ": "America/Toronto"
+      },
+      "image": "clickhouse/clickhouse-server:26.5.5.8",
+      "mem_limit": "8073741824",
+      "networks": {},
+      "ulimits": {
+        "nofile": {
+          "soft": 655350,
+          "hard": 655350
+        }
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "clickhouse_data",
+          "target": "/var/lib/clickhouse",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "./init-clickhouse.sql",
+          "target": "/docker-entrypoint-initdb.d/init.sql"
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "clickhouse-client",
+          "--user",
+          "ragflow",
+          "--password",
+          "${CLICKHOUSE_PASSWORD:?Run python scripts/local_backend.py start first}",
+          "-q",
+          "SELECT 1"
+        ],
+        "timeout": "10s",
+        "interval": "10s",
+        "retries": 30,
+        "start_period": "30s"
+      }
+    },
+    "ollama": {
+      "image": "ollama/ollama:0.15.6",
+      "networks": {},
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "ollama_data",
+          "target": "/root/.ollama"
+        }
+      ],
+      "restart": "unless-stopped",
+      "mem_limit": "4g",
+      "environment": {
+        "OLLAMA_NUM_PARALLEL": "1",
+        "OLLAMA_MAX_LOADED_MODELS": "1"
+      }
+    }
+  },
+  "volumes": {
+    "clickhouse_data": {
+      "name": "ragflow_clickhouse_data",
+      "driver": "local"
+    },
+    "esdata01": {
+      "name": "ragflow_esdata01",
+      "driver": "local"
+    },
+    "kvrocks_data": {
+      "name": "ragflow_kvrocks_data",
+      "driver": "local"
+    },
+    "minio_data": {
+      "name": "ragflow_minio_data",
+      "driver": "local"
+    },
+    "mysql_data": {
+      "name": "ragflow_mysql_data",
+      "driver": "local"
+    },
+    "nats_data": {
+      "name": "ragflow_nats_data",
+      "driver": "local"
+    },
+    "ollama_data": {}
+  }
+}

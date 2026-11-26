@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ragflow-streamlit"
+version = "0.1.0"
+description = "Modular Python services and Streamlit frontend for RAGFlow"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "ragflow-sdk @ git+https://github.com/infiniflow/ragflow.git@bb7b3c28888c21e1610678d3d7b8c2094265a644#subdirectory=sdk/python",
+  "streamlit[pdf]>=1.67,<2",
+  "requests>=2.30,<3",
+  "cryptography>=44,<47",
+  "streamlit-pdf-viewer>=0.0.26,<0.2",
+]
+
+[project.scripts]
+ragflow-studio = "ragflow_ui.launcher:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ragflow_core", "src/ragflow_ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.hatch.metadata]
+allow-direct-references = true

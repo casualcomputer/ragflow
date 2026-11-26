@@ -1,0 +1,1550 @@
+[
+  {
+    "method": "DELETE",
+    "path": "/admin/ingestors"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/services/:service_name"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/users/:username"
+  },
+  {
+    "method": "DELETE",
+    "path": "/admin/users/:username/admin"
+  },
+  {
+    "method": "DELETE",
+    "path": "/agents/:canvas_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/agents/:canvas_id/sessions"
+  },
+  {
+    "method": "DELETE",
+    "path": "/agents/:canvas_id/sessions/:session_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/agents/:canvas_id/versions/:version_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/agents/:canvas_id/webhook/credentials"
+  },
+  {
+    "method": "DELETE",
+    "path": "/chat-channels/:channel_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/chats"
+  },
+  {
+    "method": "DELETE",
+    "path": "/chats/:chat_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/chats/:chat_id/sessions"
+  },
+  {
+    "method": "DELETE",
+    "path": "/chats/:chat_id/sessions/:session_id/messages/:msg_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/compilation-template-groups/:group_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/connectors/:connector_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/chunks"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/documents"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/documents/:document_id/structure/graph"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/skills"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/:dataset_id/skills/:skill_kwd"
+  },
+  {
+    "method": "DELETE",
+    "path": "/datasets/ingestion/tasks"
+  },
+  {
+    "method": "DELETE",
+    "path": "/documents/:id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/files"
+  },
+  {
+    "method": "DELETE",
+    "path": "/langfuse/api-key"
+  },
+  {
+    "method": "DELETE",
+    "path": "/mcp/servers/:mcp_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/memories/:memory_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/messages/:memory_message"
+  },
+  {
+    "method": "DELETE",
+    "path": "/models/groups/:group_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/models/groups/:group_id/model"
+  },
+  {
+    "method": "DELETE",
+    "path": "/providers/:provider_id_or_name"
+  },
+  {
+    "method": "DELETE",
+    "path": "/providers/:provider_id_or_name/instances"
+  },
+  {
+    "method": "DELETE",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/models"
+  },
+  {
+    "method": "DELETE",
+    "path": "/searches/:search_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/skills/index"
+  },
+  {
+    "method": "DELETE",
+    "path": "/skills/spaces/:space_id"
+  },
+  {
+    "method": "DELETE",
+    "path": "/system/keys/:key"
+  },
+  {
+    "method": "DELETE",
+    "path": "/system/tokens/:key"
+  },
+  {
+    "method": "DELETE",
+    "path": "/tenant/chunk-store"
+  },
+  {
+    "method": "DELETE",
+    "path": "/tenant/metadata-store"
+  },
+  {
+    "method": "DELETE",
+    "path": "/tenants/:tenant_id/users"
+  },
+  {
+    "method": "GET",
+    "path": "/"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/all-models"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/all-models/:model_name"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/auth"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/cache"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/config/log"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/configs"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/engine"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/environments"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/hardware"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/ingestors"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/ping"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/queue/"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/queue/messages"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/sandbox/config"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/sandbox/providers"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/sandbox/providers/:provider_id/schema"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/service-types/:service_type"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/services"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/services/:service_name"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/store"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users/:username"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/variables"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/variables/:var_name"
+  },
+  {
+    "method": "GET",
+    "path": "/admin/version"
+  },
+  {
+    "method": "GET",
+    "path": "/agentbots/:agent_id/inputs"
+  },
+  {
+    "method": "GET",
+    "path": "/agentbots/:agent_id/logs/:message_id"
+  },
+  {
+    "method": "GET",
+    "path": "/agents"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/components/:component_id/input-form"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/logs/:message_id"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/sessions"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/sessions/:session_id"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/versions"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/versions/:version_id"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/:canvas_id/webhook/logs"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/attachments/:attachment_id/download"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/attachments/:attachment_id/preview"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/download"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/prompts"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/tags"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/templates"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/versions"
+  },
+  {
+    "method": "GET",
+    "path": "/all-models"
+  },
+  {
+    "method": "GET",
+    "path": "/all-models/:model_name"
+  },
+  {
+    "method": "GET",
+    "path": "/chat-channels"
+  },
+  {
+    "method": "GET",
+    "path": "/chat-channels/:channel_id"
+  },
+  {
+    "method": "GET",
+    "path": "/chat-channels/:channel_id/runtime"
+  },
+  {
+    "method": "GET",
+    "path": "/chatbots/:dialog_id/info"
+  },
+  {
+    "method": "GET",
+    "path": "/chats"
+  },
+  {
+    "method": "GET",
+    "path": "/chats/:chat_id"
+  },
+  {
+    "method": "GET",
+    "path": "/chats/:chat_id/agentic-rag"
+  },
+  {
+    "method": "GET",
+    "path": "/chats/:chat_id/sessions"
+  },
+  {
+    "method": "GET",
+    "path": "/chats/:chat_id/sessions/:session_id"
+  },
+  {
+    "method": "GET",
+    "path": "/compilation-template-groups"
+  },
+  {
+    "method": "GET",
+    "path": "/compilation-template-groups/:group_id"
+  },
+  {
+    "method": "GET",
+    "path": "/compilation-templates/builtins"
+  },
+  {
+    "method": "GET",
+    "path": "/compilation-templates/wiki-presets"
+  },
+  {
+    "method": "GET",
+    "path": "/components"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/:connector_id"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/:connector_id/logs"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/box/oauth/web/callback"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/gmail/oauth/web/callback"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/google-drive/oauth/web/callback"
+  },
+  {
+    "method": "GET",
+    "path": "/connectors/sync-logs"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts/:page_type/*slug"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts/alteration"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts/graph"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts/structure"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/artifacts/topics"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/changes"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits/:commit_id"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits/:commit_id/files"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits/:commit_id/files/:file_id/content"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits/:commit_id/tree"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/commits/diff"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/compilation/status"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents/:document_id"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks/:chunk_id"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents/:document_id/structure/claims"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/documents/:document_id/structure/graph"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/graph"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/ingestions"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/ingestions/:log_id"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/ingestions/:log_id/messages"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/ingestions/:log_id/progress"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/ingestions/summary"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/metadata/config"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/metadata/summary"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/navigation"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/navigation/:name/children"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/skills"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/:dataset_id/skills/:skill_kwd"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/ingestion/tasks"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/metadata/flattened"
+  },
+  {
+    "method": "GET",
+    "path": "/datasets/tags/aggregation"
+  },
+  {
+    "method": "GET",
+    "path": "/dify/retrieval"
+  },
+  {
+    "method": "GET",
+    "path": "/dify/retrieval/health"
+  },
+  {
+    "method": "GET",
+    "path": "/documents"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/:id"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/:id/images/:image_id"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/:id/preview"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/:id/thumbnail"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/artifact/:filename"
+  },
+  {
+    "method": "GET",
+    "path": "/documents/images/:image_id"
+  },
+  {
+    "method": "GET",
+    "path": "/files"
+  },
+  {
+    "method": "GET",
+    "path": "/files/:id"
+  },
+  {
+    "method": "GET",
+    "path": "/files/:id/ancestors"
+  },
+  {
+    "method": "GET",
+    "path": "/files/:id/parent"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/changes"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits/:commit_id"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits/:commit_id/files"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits/:commit_id/files/:file_id/content"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits/:commit_id/tree"
+  },
+  {
+    "method": "GET",
+    "path": "/folders/:folder_id/commits/diff"
+  },
+  {
+    "method": "GET",
+    "path": "/health"
+  },
+  {
+    "method": "GET",
+    "path": "/healthz"
+  },
+  {
+    "method": "GET",
+    "path": "/langfuse/api-key"
+  },
+  {
+    "method": "GET",
+    "path": "/language"
+  },
+  {
+    "method": "GET",
+    "path": "/live"
+  },
+  {
+    "method": "GET",
+    "path": "/mcp/servers"
+  },
+  {
+    "method": "GET",
+    "path": "/mcp/servers/:mcp_id"
+  },
+  {
+    "method": "GET",
+    "path": "/memories"
+  },
+  {
+    "method": "GET",
+    "path": "/memories/:memory_id"
+  },
+  {
+    "method": "GET",
+    "path": "/memories/:memory_id/config"
+  },
+  {
+    "method": "GET",
+    "path": "/messages"
+  },
+  {
+    "method": "GET",
+    "path": "/messages/:memory_message/content"
+  },
+  {
+    "method": "GET",
+    "path": "/messages/search"
+  },
+  {
+    "method": "GET",
+    "path": "/models"
+  },
+  {
+    "method": "GET",
+    "path": "/models/default"
+  },
+  {
+    "method": "GET",
+    "path": "/models/groups"
+  },
+  {
+    "method": "GET",
+    "path": "/models/groups/:group_id"
+  },
+  {
+    "method": "GET",
+    "path": "/pipelines"
+  },
+  {
+    "method": "GET",
+    "path": "/pipelines/:id"
+  },
+  {
+    "method": "GET",
+    "path": "/plugin/tools"
+  },
+  {
+    "method": "GET",
+    "path": "/providers"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/balance"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/connection"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/models"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/tasks"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/tasks/:task_id"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/models"
+  },
+  {
+    "method": "GET",
+    "path": "/providers/:provider_id_or_name/models/:model_name"
+  },
+  {
+    "method": "GET",
+    "path": "/searchbots/detail"
+  },
+  {
+    "method": "GET",
+    "path": "/searches"
+  },
+  {
+    "method": "GET",
+    "path": "/searches/:search_id"
+  },
+  {
+    "method": "GET",
+    "path": "/settings/enable-admin"
+  },
+  {
+    "method": "GET",
+    "path": "/skills/config"
+  },
+  {
+    "method": "GET",
+    "path": "/skills/space/by-folder"
+  },
+  {
+    "method": "GET",
+    "path": "/skills/spaces"
+  },
+  {
+    "method": "GET",
+    "path": "/skills/spaces/:space_id"
+  },
+  {
+    "method": "GET",
+    "path": "/system/concurrency"
+  },
+  {
+    "method": "GET",
+    "path": "/system/config"
+  },
+  {
+    "method": "GET",
+    "path": "/system/config/log"
+  },
+  {
+    "method": "GET",
+    "path": "/system/cores"
+  },
+  {
+    "method": "GET",
+    "path": "/system/doc-analyzers"
+  },
+  {
+    "method": "GET",
+    "path": "/system/environments"
+  },
+  {
+    "method": "GET",
+    "path": "/system/hardware"
+  },
+  {
+    "method": "GET",
+    "path": "/system/healthz"
+  },
+  {
+    "method": "GET",
+    "path": "/system/keys"
+  },
+  {
+    "method": "GET",
+    "path": "/system/memory"
+  },
+  {
+    "method": "GET",
+    "path": "/system/ping"
+  },
+  {
+    "method": "GET",
+    "path": "/system/quota"
+  },
+  {
+    "method": "GET",
+    "path": "/system/stats/chat"
+  },
+  {
+    "method": "GET",
+    "path": "/system/stats/group"
+  },
+  {
+    "method": "GET",
+    "path": "/system/stats/model"
+  },
+  {
+    "method": "GET",
+    "path": "/system/status"
+  },
+  {
+    "method": "GET",
+    "path": "/system/tokens"
+  },
+  {
+    "method": "GET",
+    "path": "/system/version"
+  },
+  {
+    "method": "GET",
+    "path": "/tenants"
+  },
+  {
+    "method": "GET",
+    "path": "/tenants/:tenant_id/users"
+  },
+  {
+    "method": "GET",
+    "path": "/thumbnails"
+  },
+  {
+    "method": "GET",
+    "path": "/users/me"
+  },
+  {
+    "method": "GET",
+    "path": "/users/me/admin"
+  },
+  {
+    "method": "GET",
+    "path": "/users/me/meta"
+  },
+  {
+    "method": "GET",
+    "path": "/users/me/models"
+  },
+  {
+    "method": "GET",
+    "path": "/workspace-files/:file_id/versions"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/changes"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits/:commit_id"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits/:commit_id/files"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits/:commit_id/files/:file_id/content"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits/:commit_id/tree"
+  },
+  {
+    "method": "GET",
+    "path": "/workspaces/:workspace_id/commits/diff"
+  },
+  {
+    "method": "HEAD",
+    "path": "/datasets/:dataset_id/artifacts"
+  },
+  {
+    "method": "HEAD",
+    "path": "/datasets/:dataset_id/skills"
+  },
+  {
+    "method": "PATCH",
+    "path": "/agents/:canvas_id/versions/:version_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/chat-channels/:channel_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/chats/:chat_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/chats/:chat_id/sessions/:session_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/connectors/:connector_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/datasets/:dataset_id/documents/:document_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks"
+  },
+  {
+    "method": "PATCH",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks/:chunk_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/datasets/:dataset_id/documents/metadatas"
+  },
+  {
+    "method": "PATCH",
+    "path": "/models"
+  },
+  {
+    "method": "PATCH",
+    "path": "/models/default"
+  },
+  {
+    "method": "PATCH",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/models/*model_name"
+  },
+  {
+    "method": "PATCH",
+    "path": "/tenants/:tenant_id"
+  },
+  {
+    "method": "PATCH",
+    "path": "/users/me"
+  },
+  {
+    "method": "PATCH",
+    "path": "/users/me/models"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/login"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/logout"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/queue/messages"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/reports"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/sandbox/config"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/sandbox/test"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/services/:service_name"
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users"
+  },
+  {
+    "method": "POST",
+    "path": "/agentbots/:agent_id/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/agents"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/components/:component_id/debug"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/publish"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/reset"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/run"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/sessions"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/upload"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/versions/:version_id/apply"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:canvas_id/webhook/credentials"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/:session_id/cancel"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/chat/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/agents/test-db-connection"
+  },
+  {
+    "method": "POST",
+    "path": "/audio/speech"
+  },
+  {
+    "method": "POST",
+    "path": "/audio/transcriptions"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout"
+  },
+  {
+    "method": "POST",
+    "path": "/chat-channels"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/audio/speech"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/audio/transcription"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/mindmap"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/recommendation"
+  },
+  {
+    "method": "POST",
+    "path": "/chat/to-model"
+  },
+  {
+    "method": "POST",
+    "path": "/chatbots/:dialog_id/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/chats"
+  },
+  {
+    "method": "POST",
+    "path": "/chats/:chat_id/sessions"
+  },
+  {
+    "method": "POST",
+    "path": "/compilation-template-groups"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/:connector_id/rebuild"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/:connector_id/resume-failed-sync"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/:connector_id/test"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/box/oauth/web/result"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/box/oauth/web/start"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/google/oauth/web/result"
+  },
+  {
+    "method": "POST",
+    "path": "/connectors/google/oauth/web/start"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/chunks"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/commits"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents/:document_id/chunks"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents/apply-parser-config"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents/batch-update-status"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents/parse"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/documents/stop"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/embedding/check"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/metadata/update"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/:dataset_id/search"
+  },
+  {
+    "method": "POST",
+    "path": "/datasets/search"
+  },
+  {
+    "method": "POST",
+    "path": "/dify/retrieval"
+  },
+  {
+    "method": "POST",
+    "path": "/documents/ingest"
+  },
+  {
+    "method": "POST",
+    "path": "/documents/upload"
+  },
+  {
+    "method": "POST",
+    "path": "/embeddings"
+  },
+  {
+    "method": "POST",
+    "path": "/file/ocr"
+  },
+  {
+    "method": "POST",
+    "path": "/file/parse"
+  },
+  {
+    "method": "POST",
+    "path": "/files"
+  },
+  {
+    "method": "POST",
+    "path": "/files/link-to-datasets"
+  },
+  {
+    "method": "POST",
+    "path": "/files/move"
+  },
+  {
+    "method": "POST",
+    "path": "/folders/:folder_id/commits"
+  },
+  {
+    "method": "POST",
+    "path": "/langfuse/api-key"
+  },
+  {
+    "method": "POST",
+    "path": "/mcp"
+  },
+  {
+    "method": "POST",
+    "path": "/mcp/servers"
+  },
+  {
+    "method": "POST",
+    "path": "/mcp/servers/:mcp_id/test"
+  },
+  {
+    "method": "POST",
+    "path": "/mcp/servers/import"
+  },
+  {
+    "method": "POST",
+    "path": "/memories"
+  },
+  {
+    "method": "POST",
+    "path": "/messages"
+  },
+  {
+    "method": "POST",
+    "path": "/models/groups"
+  },
+  {
+    "method": "POST",
+    "path": "/models/groups/:group_id/model"
+  },
+  {
+    "method": "POST",
+    "path": "/openai/:chat_id/chat/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/providers/:provider_id_or_name/connection"
+  },
+  {
+    "method": "POST",
+    "path": "/providers/:provider_id_or_name/instances"
+  },
+  {
+    "method": "POST",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name/models"
+  },
+  {
+    "method": "POST",
+    "path": "/rerank"
+  },
+  {
+    "method": "POST",
+    "path": "/retrieval"
+  },
+  {
+    "method": "POST",
+    "path": "/searchbots/ask"
+  },
+  {
+    "method": "POST",
+    "path": "/searchbots/mindmap"
+  },
+  {
+    "method": "POST",
+    "path": "/searchbots/related-questions"
+  },
+  {
+    "method": "POST",
+    "path": "/searchbots/retrieval"
+  },
+  {
+    "method": "POST",
+    "path": "/searches"
+  },
+  {
+    "method": "POST",
+    "path": "/searches/:search_id/completions"
+  },
+  {
+    "method": "POST",
+    "path": "/skills/config"
+  },
+  {
+    "method": "POST",
+    "path": "/skills/index"
+  },
+  {
+    "method": "POST",
+    "path": "/skills/reindex"
+  },
+  {
+    "method": "POST",
+    "path": "/skills/search"
+  },
+  {
+    "method": "POST",
+    "path": "/skills/spaces"
+  },
+  {
+    "method": "POST",
+    "path": "/system/keys"
+  },
+  {
+    "method": "POST",
+    "path": "/system/tokens"
+  },
+  {
+    "method": "POST",
+    "path": "/tasks/:session_id/cancel"
+  },
+  {
+    "method": "POST",
+    "path": "/tenant/chunk-store"
+  },
+  {
+    "method": "POST",
+    "path": "/tenant/metadata-store"
+  },
+  {
+    "method": "POST",
+    "path": "/tenants/:tenant_id/users"
+  },
+  {
+    "method": "POST",
+    "path": "/users"
+  },
+  {
+    "method": "POST",
+    "path": "/workspaces/:workspace_id/commits"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/config/log"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/queue/messages"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/services/:service_name"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/users/:username/activate"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/users/:username/admin"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/users/:username/password"
+  },
+  {
+    "method": "PUT",
+    "path": "/admin/variables"
+  },
+  {
+    "method": "PUT",
+    "path": "/agents/:canvas_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/agents/:canvas_id/tags"
+  },
+  {
+    "method": "PUT",
+    "path": "/chats/:chat_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/chats/:chat_id/sessions/:session_id/messages/:msg_id/feedback"
+  },
+  {
+    "method": "PUT",
+    "path": "/compilation-template-groups/:group_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/datasets/:dataset_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/datasets/:dataset_id/artifacts/:page_type/*slug"
+  },
+  {
+    "method": "PUT",
+    "path": "/datasets/:dataset_id/documents/:document_id/metadata/config"
+  },
+  {
+    "method": "PUT",
+    "path": "/datasets/:dataset_id/metadata/config"
+  },
+  {
+    "method": "PUT",
+    "path": "/datasets/ingestion/tasks"
+  },
+  {
+    "method": "PUT",
+    "path": "/documents/:id"
+  },
+  {
+    "method": "PUT",
+    "path": "/langfuse/api-key"
+  },
+  {
+    "method": "PUT",
+    "path": "/mcp/servers/:mcp_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/memories/:memory_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/messages/:memory_message"
+  },
+  {
+    "method": "PUT",
+    "path": "/providers"
+  },
+  {
+    "method": "PUT",
+    "path": "/providers/:provider_id_or_name/instances/:instance_id_or_name"
+  },
+  {
+    "method": "PUT",
+    "path": "/searches/:search_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/skills/spaces/:space_id"
+  },
+  {
+    "method": "PUT",
+    "path": "/system/concurrency"
+  },
+  {
+    "method": "PUT",
+    "path": "/system/config/log"
+  },
+  {
+    "method": "PUT",
+    "path": "/system/cores"
+  },
+  {
+    "method": "PUT",
+    "path": "/system/memory"
+  }
+]
